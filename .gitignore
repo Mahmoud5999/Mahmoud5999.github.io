@@ -37,4 +37,8 @@ dist-ssr
 coverage/
 
 # Archive
+*.tar.gz.clippy
+
+# Local archives
 *.tar.gz
+.clippy/
