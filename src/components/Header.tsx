@@ -39,7 +39,7 @@ export default function Header({ active, theme, onToggleTheme, progress }: Props
       <div ref={menuRef} className="mx-auto max-w-[1100px] px-6 sm:px-8 h-[64px] flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-[var(--inv-bg)] text-[var(--inv-text)] grid place-items-center font-bold mono text-[13px]">MG</div>
-          <span className="mono text-[11px] tracking-[0.18em] text-[var(--text-dim)] uppercase" dir="ltr">Mahmoud Ghanem — {profile.cohort}</span>
+          <span className="mono text-[11px] tracking-[0.18em] text-[var(--text-dim)] uppercase" dir="ltr">Mahmoud Ghanem — 2026</span>
         </div>
 
         <nav className="hidden md:flex items-center gap-1" aria-label="التنقل الرئيسي">
@@ -69,9 +69,9 @@ export default function Header({ active, theme, onToggleTheme, progress }: Props
             aria-expanded={menuOpen}
           >
             <div className="w-3.5 flex flex-col gap-1">
-              <span className={`h-px bg-[var(--inv-text)] block transition-all ${menuOpen ? 'rotate-45 translate-y-[3px]' : ''}`} />
-              <span className={`h-px bg-[var(--inv-text)] block transition-all ${menuOpen ? 'opacity-0' : ''}`} />
-              <span className={`h-px bg-[var(--inv-text)] block transition-all ${menuOpen ? '-rotate-45 -translate-y-[3px]' : ''}`} />
+              <span className={`h-px bg-[var(--text)] block transition-all ${menuOpen ? 'rotate-45 translate-y-[3px]' : ''}`} />
+              <span className={`h-px bg-[var(--text)] block transition-all ${menuOpen ? 'opacity-0' : ''}`} />
+              <span className={`h-px bg-[var(--text)] block transition-all ${menuOpen ? '-rotate-45 -translate-y-[3px]' : ''}`} />
             </div>
           </button>
         </div>
@@ -89,7 +89,7 @@ export default function Header({ active, theme, onToggleTheme, progress }: Props
 
       {/* scroll progress */}
       <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-transparent">
-        <div className="h-full bg-[var(--inv-text)] transition-[width] duration-150 ease-out" style={{ width: `${progress}%` }} />
+        <div className="h-full bg-[var(--text)] transition-[width] duration-150 ease-out" style={{ width: `${progress}%` }} />
       </div>
     </header>
   );

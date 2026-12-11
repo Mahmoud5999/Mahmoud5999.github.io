@@ -15,10 +15,16 @@ export default function Projects() {
               className={`relative overflow-hidden p-6 sm:p-8 ${
                 idx === 0
                   ? 'rounded-[24px] bg-[var(--card)] border border-[var(--border)]'
-                  : 'rounded-[20px] bg-[var(--card)]/40 border border-[var(--border)]'
+                  : 'rounded-[20px] border border-[var(--border)]'
               }`}
+              style={idx === 0 ? undefined : { background: 'color-mix(in srgb, var(--card) 40%, transparent)' }}
             >
-              {idx === 0 && <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[var(--inv-text)]/30 to-transparent" />}
+              {idx === 0 && (
+                <div
+                  className="absolute top-0 left-0 right-0 h-px"
+                  style={{ background: 'linear-gradient(to right, transparent, color-mix(in srgb, var(--text) 30%, transparent), transparent)' }}
+                />
+              )}
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-6">
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
@@ -36,10 +42,17 @@ export default function Projects() {
                   </div>
                 </div>
                 <div className="shrink-0 w-full sm:w-[160px] aspect-[4/3] rounded-xl bg-[var(--bg)] border border-[var(--border)] grid place-items-center">
-                  <div className="text-center">
-                    <div className="w-10 h-10 mx-auto rounded-full bg-[var(--inv-bg)] text-[var(--inv-text)] grid place-items-center mono text-[12px] font-bold mb-2">MG</div>
-                    <span className="mono text-[10px] text-[var(--text-faint)]">mahmoud.dev</span>
-                  </div>
+                  {p.live ? (
+                    <div className="text-center">
+                      <div className="w-10 h-10 mx-auto rounded-full bg-[var(--inv-bg)] text-[var(--inv-text)] grid place-items-center mono text-[12px] font-bold mb-2">MG</div>
+                      <span className="mono text-[10px] text-[var(--text-faint)]" dir="ltr">mahmoud.dev</span>
+                    </div>
+                  ) : (
+                    <div className="text-center">
+                      <div className="w-10 h-10 mx-auto rounded-full bg-[var(--card)] border border-[var(--border-strong)] grid place-items-center mono text-[12px] font-bold mb-2" dir="ltr">{p.id}</div>
+                      <span className="mono text-[10px] text-[var(--text-faint)]" dir="ltr">{p.tech[0]}</span>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>

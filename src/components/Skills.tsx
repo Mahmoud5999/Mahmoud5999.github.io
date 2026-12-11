@@ -46,8 +46,14 @@ export default function Skills() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)]/60 p-4 flex items-start gap-3">
-            <span className="mt-0.5 w-5 h-5 rounded-full bg-[var(--inv-text)]/10 grid place-items-center text-[11px]">✦</span>
+          <div
+            className="rounded-2xl border border-[var(--border)] p-4 flex items-start gap-3"
+            style={{ background: 'color-mix(in srgb, var(--card) 60%, transparent)' }}
+          >
+            <span
+              className="mt-0.5 w-5 h-5 rounded-full grid place-items-center text-[11px]"
+              style={{ background: 'color-mix(in srgb, var(--text) 10%, transparent)' }}
+            >✦</span>
             <p className="text-[12px] leading-[1.7] text-[var(--text-dim)]">
               بتعلم باستمرار من YouTube والـ Docs. كل مهارة هنا اتعلمتها بمشروع صغير — سواء صفحة HTML أو فيديو مونتاج قصير.
             </p>

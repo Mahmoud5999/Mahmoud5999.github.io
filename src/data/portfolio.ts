@@ -65,7 +65,7 @@ export const projects: Project[] = [
     title: 'موقعي الشخصي — أول مشروع',
     year: '2026',
     live: true,
-    desc: 'ده أول موقع أعمله من الصفر. هدفه بسيط: أعرض نفسي ومهاراتي وأبدأ أبني portfolio حقيقي. ثيم داكن، عربي RTL، Minimal.',
+    desc: 'ده أول موقع أعمله من الصفر. هدفه بسيط: أعرض نفسي ومهاراتي وأبدأ أبني portfolio حقيقي. ثيم داكن وفاتح، عربي RTL، Minimal.',
     tech: ['React', 'TypeScript', 'Tailwind CSS'],
   },
   {

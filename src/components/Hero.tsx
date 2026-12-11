@@ -20,7 +20,7 @@ export default function Hero() {
           <div className="mt-4 flex flex-wrap items-baseline gap-3">
             <p className="mono text-[13px] sm:text-[14px] text-[var(--text-dim)] tracking-wide" dir="ltr">{profile.nameEn}</p>
             <span className="text-[var(--border-strong)]">—</span>
-            <p className="text-[15px] sm:text-[18px] text-[var(--text)] font-medium">طالب مهتم بـ AI و مونتاج و برمجة</p>
+            <p className="text-[15px] sm:text-[18px] text-[var(--text)] font-medium">طالب إدارة أعمال التكنولوجيا — مهتم بالـ AI والبرمجة والمونتاج</p>
           </div>
         </div>
 
@@ -71,7 +71,7 @@ export default function Hero() {
             </div>
             <div className="flex items-center justify-between mb-6">
               <span className="mono text-[11px] tracking-[0.15em] text-[var(--text-faint)]">PROFILE_CARD</span>
-              <span className="w-2 h-2 rounded-full bg-[var(--text-faint)]/30" />
+              <span className="w-2 h-2 rounded-full bg-[var(--text-faint)] opacity-30" />
             </div>
             <div className="space-y-4 text-[13px] leading-relaxed">
               <div className="flex justify-between border-b border-[var(--border)] pb-3">
@@ -92,9 +92,9 @@ export default function Hero() {
               </div>
             </div>
             <div className="mt-6 pt-5 border-t border-[var(--border)] flex gap-2">
-              <div className="flex-1 h-1 rounded-full bg-[var(--inv-text)]" />
-              <div className="flex-1 h-1 rounded-full bg-[var(--inv-text)]/20" />
-              <div className="flex-1 h-1 rounded-full bg-[var(--inv-text)]/10" />
+              <div className="flex-1 h-1 rounded-full bg-[var(--text)]" />
+              <div className="flex-1 h-1 rounded-full bg-[var(--text)] opacity-20" />
+              <div className="flex-1 h-1 rounded-full bg-[var(--text)] opacity-10" />
             </div>
           </div>
         </div>
