@@ -1,0 +1,41 @@
+{
+  "name": "mahmoud-ghanem-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio الشخصي لمحمود غانم - طالب بكلية تكنولوجيا الإدارة ونظم المعلومات، جامعة بورسعيد. مهتم بالذكاء الاصطناعي والمونتاج والبرمجة",
+  "author": "Mahmoud Mohamed Ghanem",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.2",
+    "@vitejs/plugin-react": "^4.4.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.1"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "tailwindcss",
+    "developer",
+    "AI",
+    "montage",
+    "cybersecurity"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
